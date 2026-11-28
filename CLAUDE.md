@@ -80,6 +80,7 @@ Les sketches sont organisés par type de carte dans `sketches/` :
 Le dossier `sketches/common/` contient les fichiers partagés :
 - `credentials.h` - Identifiants WiFi et MQTT (lié par symlink dans les projets)
 - `credentials.h.example` - Template versionné avec placeholders
+- `WMD-2401-8/` - Codes de la télécommande IR 24 touches de la guirlande LED (NEC, adresse `0x00F7`) : `WMD_2401_8.h` (constantes `WMD_*` au format IRLib2), `README.md` et photo
 
 **Important** : Les symlinks doivent utiliser des chemins absolus pour fonctionner avec le compilateur Arduino :
 ```bash
@@ -282,6 +283,7 @@ Carte Adafruit avec 10 NeoPixels, accéléromètre, micro, capteur de températu
 - `Sound_VUMeter/` - VU-mètre avancé avec 3 modes d'affichage et peak hold
 - `Simon_Game/` - Jeu de mémoire Simon avec pads capacitifs et sons
 - `Touch_Test/` - Test des pads capacitifs (valeurs brutes sur série)
+- `IR_Decoder/` - Décodeur de télécommande infrarouge (récepteur IR intégré, IRLib2 de `Adafruit_CircuitPlayground`) : protocole, valeur, adresse/commande NEC, flash NeoPixel, tableau C des codes relevés (bouton gauche). Codes de la télécommande de guirlande dans `sketches/common/WMD-2401-8/`
 
 ## NodeMCU
 
